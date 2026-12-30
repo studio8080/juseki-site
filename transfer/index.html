@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>呪積｜引き継ぎ</title><style>body{background:#110e0c;color:#f5deb2;text-align:center;margin:3rem 1rem;font-family:serif}</style></head>
+<body><h1>呪積</h1><p>無料版 → 異境篇</p><p>読み取り後は異境篇に戻ってください。</p>
+<script>
+const dest="https://juseki-pass.studio-kokokikaku.workers.dev"
+if(window.opener){
+  function answer(e){
+    if(e.origin!==dest||e.source!==window.opener||e.data!=='juseki.read')return
+    removeEventListener('message',answer)
+    let raw=null
+    try{raw=localStorage.getItem('juseki.v1')}catch{}
+    e.source.postMessage({type:'juseki.v1',raw:raw&&raw.length<=2000000?raw:null},dest)
+  }
+  addEventListener('message',answer)
+  window.opener.postMessage('juseki.ready',dest)
+}
+</script></body></html>
