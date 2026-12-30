@@ -8,10 +8,10 @@
 
 
 
-  <script type="module" crossorigin src="./assets/index-BazyWE1k.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/three-Z5NWWi0m.js">
+  <script type="module" crossorigin src="./assets/index-BjFr-1DS.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-DNMNEx9y.js">
   <link rel="modulepreload" crossorigin href="./assets/physics-MvAxsVN8.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-lZWIP4ok.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-n9ozIl7J.css">
 <title>呪積（じゅせき）JUSEKI｜無料で遊べる和風ホラーの3Dパズル</title>
 <meta name="description" content="呪物を回し、台座に13個置いて封印。崩れる前に得点を残せるか。スマホ・タブレット・PCのブラウザで、インストールせずに遊べます。18歳以上向け。">
 <link rel="canonical" href="https://juseki.kokokikaku.com/">
@@ -24,7 +24,7 @@
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://juseki.kokokikaku.com/juseki-13.jpg">
 <meta name="twitter:title" content="呪積（じゅせき）JUSEKI｜無料で遊べる和風ホラーの3Dパズル"><meta name="twitter:description" content="呪物を回し、台座に13個置いて封印。崩れる前に得点を残せるか。スマホ・タブレット・PCのブラウザで、インストールせずに遊べます。18歳以上向け。"><meta name="twitter:image:alt" content="呪積 JUSEKI">
 <link rel="icon" href="/favicon.ico" sizes="32x32 192x192"><link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" sizes="180x180" href="/icon-180.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"呪積 JUSEKI 呪物を積む3Dパズル","alternateName":["呪積","JUSEKI"],"url":"https://juseki.kokokikaku.com/","description":"呪物を回し、重心を見極め、13個を封じる。静かな恐怖の立体バランスゲーム。","image":"https://juseki.kokokikaku.com/juseki-13.jpg","inLanguage":["ja","en","ko","zh-TW","es","pt-BR"],"gamePlatform":["Web browser"],"genre":["Physics puzzle","Horror"],"@id":"https://juseki.kokokikaku.com/#game","isAccessibleForFree":true,"playMode":"https://schema.org/SinglePlayer","applicationCategory":"GameApplication","audience":{"@type":"PeopleAudience","suggestedMinAge":18},"publisher":{"@type":"Organization","name":"ここ企画","url":"https://kokokikaku.com/"},"offers":{"@type":"Offer","price":0,"priceCurrency":"JPY","url":"https://juseki.kokokikaku.com/"}}</script><link rel="manifest" href="/manifest.webmanifest"></head>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"呪積 JUSEKI 呪物を積む3Dパズル","alternateName":["呪積","JUSEKI"],"url":"https://juseki.kokokikaku.com/","description":"呪物を回し、重心を見極め、13個を封じる。静かな恐怖の立体バランスゲーム。","image":"https://juseki.kokokikaku.com/juseki-13.jpg","inLanguage":["ja","en","ko","zh-TW","es","pt-BR"],"gamePlatform":["Web browser","Android"],"genre":["Physics puzzle","Horror"],"@id":"https://juseki.kokokikaku.com/#game","isAccessibleForFree":true,"playMode":"https://schema.org/SinglePlayer","applicationCategory":"GameApplication","audience":{"@type":"PeopleAudience","suggestedMinAge":18},"publisher":{"@type":"Organization","name":"ここ企画","url":"https://kokokikaku.com/"},"offers":{"@type":"Offer","price":0,"priceCurrency":"JPY","url":"https://juseki.kokokikaku.com/"}}</script><link rel="manifest" href="/manifest.webmanifest"></head>
 <body data-scene="home">
 <div id="room" aria-hidden="true"><div></div><div></div></div>
 <canvas id="stage" aria-label="呪物と祭壇の立体表示"></canvas>
@@ -48,13 +48,15 @@
       <button type="button" class="chapter" id="place" aria-haspopup="dialog">舞台</button>
       <h1>呪積<span class="seal">封印</span></h1>
       <button type="button" id="film" class="roman" aria-haspopup="dialog">JUSEKI<span>▶ 0:15</span></button>
+      <button type="button" id="stageRank" aria-haspopup="dialog"><span></span><b></b><small></small></button>
+      <div id="record"></div>
       <p class="tagline">十三個目で、扉が開く。</p>
       <div class="vault"><button id="earlier" data-icon="back"></button><span id="vault"></span><button id="later" data-icon="next"></button></div>
       <button id="vaultGate" hidden aria-haspopup="dialog"></button>
       <button class="primary" id="start"><img src="./crest.svg" alt=""><span>儀式を始める</span><b>⟶</b></button>
       <div class="pair"><button id="catalog" data-icon="book">呪物図録</button><button data-icon="how" id="help">遊び方</button></div>
     </div>
-    <div id="record"></div>
+
   </section>
   <nav>
     <button id="expansion" hidden></button>
