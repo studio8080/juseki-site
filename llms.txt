@@ -9,5 +9,7 @@
 - [Español](https://juseki.kokokikaku.com/es/): Gira y apila reliquias en 3D. Sella 13 piezas en una cámara embrujada.
 - [Português (BR)](https://juseki.kokokikaku.com/pt-BR/): Gire e empilhe relíquias em 3D. Sele 13 peças em uma câmara assombrada.
 
+- [Play JUSEKI in a browser](https://juseki.kokokikaku.com/)
+- [15-second trailer](https://juseki.kokokikaku.com/trailer/)
 - [Terms](https://juseki.kokokikaku.com/web-terms.html)
 - [Privacy](https://juseki.kokokikaku.com/web-privacy.html)
