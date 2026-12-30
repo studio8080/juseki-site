@@ -1,1 +1,115 @@
-<!doctype html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'"><meta name="description" content="呪積 JUSEKIのプライバシーポリシー、利用規約、事前登録特典の案内。"><title>呪積 JUSEKI · 規約とプライバシー</title><link rel="stylesheet" href="/guide.css"></head><body><header>呪積 ／ JUSEKI</header><main><h1>規約とプライバシー</h1><p>ここ企画が提供する、一人用の立体バランスゲーム「呪積 JUSEKI」のご案内です。運営上の対象は18歳以上です。</p><nav><a href="/android-privacy.html">プライバシーポリシー / Privacy</a><a href="/terms.html">利用規約 / Terms</a><a href="/preregistration/">事前登録特典 / Pre-registration reward</a></nav><p>このページは規約・ポリシーの公開用です。アプリの配信や事前登録の受付状態はGoogle Playの表示をご確認ください。</p><p>お問い合わせ：<a href="mailto:studio@kokokikaku.com">studio@kokokikaku.com</a></p></main><footer>ここ企画 / Studio Kokokikaku · 運営責任者 武田翔太<br><a href="https://kokokikaku.com/">運営者サイト</a></footer></body></html>
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d1110">
+
+<link rel="icon" sizes="32x32" type="image/png" href="./icon-32.png">
+<link rel="apple-touch-icon" href="./icon-180.png">
+
+  <script type="module" crossorigin src="./assets/index-CpUw4CWk.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-Z5NWWi0m.js">
+  <link rel="modulepreload" crossorigin href="./assets/physics-MvAxsVN8.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-BetaLd3q.css">
+<title>呪積 JUSEKI 呪物を積む3Dパズル</title>
+<meta name="description" content="呪物を回し、重心を見極め、13個を封じる。静かな恐怖の立体バランスゲーム。">
+<link rel="canonical" href="https://juseki.kokokikaku.com/">
+<meta property="og:title" content="呪積 JUSEKI 呪物を積む3Dパズル"><meta property="og:description" content="呪物を回し、重心を見極め、13個を封じる。静かな恐怖の立体バランスゲーム。">
+<meta property="og:url" content="https://juseki.kokokikaku.com/"><meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://juseki.kokokikaku.com/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="呪積 JUSEKI">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://juseki.kokokikaku.com/og.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"呪積 JUSEKI 呪物を積む3Dパズル","alternateName":["呪積","JUSEKI"],"url":"https://juseki.kokokikaku.com/","description":"呪物を回し、重心を見極め、13個を封じる。静かな恐怖の立体バランスゲーム。","image":"https://juseki.kokokikaku.com/og.jpg","inLanguage":["ja","en","ko","zh-TW","es","pt-BR"],"gamePlatform":["Web browser"],"genre":["Physics puzzle","Horror"],"playMode":"SinglePlayer","applicationCategory":"GameApplication","audience":{"@type":"PeopleAudience","suggestedMinAge":18},"publisher":{"@type":"Organization","name":"ここ企画","url":"https://kokokikaku.com/"},"offers":{"@type":"Offer","price":0,"priceCurrency":"JPY","url":"https://juseki.kokokikaku.com/"}}</script><link rel="manifest" href="/manifest.webmanifest"></head>
+<body data-scene="home">
+<div id="room" aria-hidden="true"><div></div><div></div></div>
+<canvas id="stage" aria-label="呪物と祭壇の立体表示"></canvas>
+<div id="vignette"></div>
+<div id="omen"></div>
+<div id="reviewBadge" hidden role="status"></div>
+<div id="curse" hidden aria-hidden="true">
+  <svg viewBox="0 0 400 400" fill="none" aria-hidden="true">
+    <circle cx="200" cy="200" r="142"/><circle cx="200" cy="200" r="128"/>
+    <path d="M200 35 343 282 57 282Z M200 365 57 118 343 118Z"/>
+    <path d="m70 50 47 92-24 14 67 79-21 22 87 105 M270 40l-35 103 28 10-41 78 22 16-51 111"/>
+    <path d="M200 48v35m0 234v35M48 200h35m234 0h35"/>
+  </svg>
+  <div><small id="curseMark"></small><strong id="curseTitle"></strong><p id="curseStory"></p></div>
+</div>
+<div id="ritualFx" aria-hidden="true"></div>
+<div id="loading" role="status"><img src="./crest.svg" alt=""><p>収蔵庫を開いています</p><noscript>JavaScript / WebGL 2 · 18+<br><a lang="ja" hreflang="ja" href="/ja/">日本語</a> · <a lang="en" hreflang="en" href="/en/">English</a> · <a lang="ko" hreflang="ko" href="/ko/">한국어</a> · <a lang="zh-TW" hreflang="zh-TW" href="/zh-TW/">繁體中文</a> · <a lang="es" hreflang="es" href="/es/">Español</a> · <a lang="pt-BR" hreflang="pt-BR" href="/pt-BR/">Português (BR)</a></noscript></div>
+<main hidden>
+  <section id="home">
+    <div class="title">
+      <button type="button" class="chapter" id="place" aria-haspopup="dialog">舞台</button>
+      <h1>呪積<span class="seal">封印</span></h1>
+      <button type="button" id="film" class="roman" aria-haspopup="dialog">JUSEKI<span>▶ 0:15</span></button>
+      <p class="tagline">十三個目で、扉が開く。</p>
+      <div class="vault"><button id="earlier" data-icon="back"></button><span id="vault"></span><button id="later" data-icon="next"></button></div>
+      <button id="vaultGate" hidden aria-haspopup="dialog"></button>
+      <button class="primary" id="start"><img src="./crest.svg" alt=""><span>儀式を始める</span><b>⟶</b></button>
+      <div class="pair"><button id="catalog" data-icon="book">呪物図録</button><button data-icon="how" id="help">遊び方</button></div>
+    </div>
+    <div id="record"></div>
+  </section>
+  <nav>
+    <button id="expansion" hidden></button>
+    <button class="round" id="ranks" data-icon="rank"></button>
+    <button class="round" id="sound" aria-label="音を切る" data-icon="on"></button>
+    <button class="round" id="pause" aria-label="一時停止" data-icon="pause" hidden></button>
+    <button class="round" id="settings" aria-label="設定" data-icon="gear"></button>
+  </nav>
+  <section id="play" hidden>
+    <button id="bank" hidden></button>
+    <div class="counter"><img src="./crest.svg" alt=""><div><small>封印数</small><div id="marks"></div></div><div><div id="score"></div><small id="pts"></small></div></div>
+    <div class="item"><small id="num"></small><h2 id="name"></h2><p id="advice"></p></div>
+    <div id="controls">
+      <div id="hint" role="status">ドラッグで移動　・　背景で視点を回す</div>
+      <div id="row">
+        <button data-icon="ccw" id="left" aria-label="左に15度回す">左回転</button>
+        <button data-icon="cw" id="right" aria-label="右に15度回す">右回転</button>
+        <button data-icon="tip" id="tip" aria-label="奥に90度倒す">倒す</button>
+        <button data-icon="roll" id="roll" aria-label="横に90度転がす">転がす</button>
+        <button id="drop" class="primary" data-icon="drop">置く</button>
+      </div>
+    </div>
+    <div class="views">
+      <button id="bird" class="round" data-icon="bird" aria-label="真上から見る"></button>
+      <button id="zoom" class="round" data-icon="zoom" aria-label="拡大・縮小"></button>
+    </div>
+    <div id="phrase" aria-live="polite"></div>
+  </section>
+  <section id="memory" hidden>
+    <div class="frameTools">
+      <button id="returnTower" data-icon="back"></button>
+      <button id="zoomTower" class="round" data-icon="zoom"></button>
+    </div>
+    <div class="inscription">
+      <div id="sealLocation"></div>
+      <div id="sealStats"></div>
+      <p id="sealHint"></p>
+    </div>
+  </section>
+  <section id="exhibit" hidden>
+    <button id="back" data-icon="back">戻る</button>
+    <article>
+      <small id="page"></small><h2 id="caption"></h2>
+      <p id="lore"></p><p class="dim">ドラッグで回転</p>
+      <div class="bookNav"><button class="round" id="prev" data-icon="back" aria-label="前の呪物"></button><span id="index"></span><button class="round" id="next" data-icon="next" aria-label="次の呪物"></button></div>
+    </article>
+  </section>
+</main>
+<dialog id="modal" aria-labelledby="heading">
+  <div id="sheet">
+    <small id="rubric"></small><h2 id="heading"></h2>
+    <div id="copy"></div><div id="actions"></div>
+  </div>
+</dialog>
+<dialog id="cinema" aria-labelledby="filmName">
+  <header><span id="filmName"></span><button type="button" id="exitFilm" autofocus>×</button></header>
+  <video id="movie" controls playsinline preload="none" aria-labelledby="filmName"></video>
+  <p id="filmError" role="status" hidden></p>
+</dialog>
+</body></html>
+

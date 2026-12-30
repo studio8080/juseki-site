@@ -1,0 +1,13 @@
+# JUSEKI · 呪積
+
+> Turn and stack haunted objects in 3D. How high can you build in the dark? 18+. Three vaults, nine locations and 54 playable relics in the free edition, including six rare relics. A game by Studio Kokokikaku. Stories and objects are fictional.
+
+- [日本語](https://juseki.kokokikaku.com/ja/): 呪物を回し、重心を見極め、13個を封じる。静かな恐怖の立体バランスゲーム。
+- [English](https://juseki.kokokikaku.com/en/): Turn and stack haunted objects in 3D. How high can you build in the dark?
+- [한국어](https://juseki.kokokikaku.com/ko/): 저주받은 물건을 돌려 13개를 봉인하는 공포 퍼즐.
+- [繁體中文](https://juseki.kokokikaku.com/zh-TW/): 轉動詭異的收藏品，找出重心，封印13件呪物。
+- [Español](https://juseki.kokokikaku.com/es/): Gira y apila reliquias en 3D. Sella 13 piezas en una cámara embrujada.
+- [Português (BR)](https://juseki.kokokikaku.com/pt-BR/): Gire e empilhe relíquias em 3D. Sele 13 peças em uma câmara assombrada.
+
+- [Terms](https://juseki.kokokikaku.com/web-terms.html)
+- [Privacy](https://juseki.kokokikaku.com/web-privacy.html)
