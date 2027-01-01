@@ -8,10 +8,10 @@
 
 
 
-  <script type="module" crossorigin src="./assets/index-nBLPhzvV.js"></script>
+  <script type="module" crossorigin src="./assets/index-DuKNxyMn.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/three-CI90zPOT.js">
   <link rel="modulepreload" crossorigin href="./assets/physics-MvAxsVN8.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-DQFYa0Yi.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-BB1aes7U.css">
 <title>呪積（じゅせき）JUSEKI｜無料で遊べる和風ホラーの3Dパズル</title>
 <meta name="description" content="呪物を回し、台座に13個置いて封印。崩れる前に得点を残せるか。スマホ・タブレット・PCのブラウザで、インストールせずに遊べます。18歳以上向け。">
 <link rel="canonical" href="https://juseki.kokokikaku.com/">
@@ -58,19 +58,20 @@
       <div class="vault"><button id="earlier" data-icon="back"></button><span id="vault"></span><button id="later" data-icon="next"></button></div>
       <button id="vaultGate" hidden aria-haspopup="dialog"></button>
       <button class="primary" id="start"><img src="./crest.svg" alt=""><span>儀式を始める</span><b>⟶</b></button>
+      <div class="offerRow"><button id="spellBook" aria-haspopup="dialog"></button><button id="expansion" hidden></button></div>
       <div id="homeStore" hidden></div>
       <div class="pair"><button id="catalog" data-icon="book">呪物図録</button><button data-icon="how" id="help">遊び方</button></div>
     </div>
 
   </section>
   <nav>
-    <button id="expansion" hidden></button>
     <button class="round" id="ranks" data-icon="rank"></button>
     <button class="round" id="sound" aria-label="音を切る" data-icon="on"></button>
     <button class="round" id="pause" aria-label="一時停止" data-icon="pause" hidden></button>
     <button class="round" id="settings" aria-label="設定" data-icon="gear"></button>
   </nav>
   <section id="play" hidden>
+    <button id="spellUse" hidden aria-haspopup="dialog"></button>
     <button id="bank" hidden></button>
     <div class="counter"><img src="./crest.svg" alt=""><div><small>封印数</small><div id="marks"></div></div><div><div id="score"></div><small id="pts"></small></div></div>
     <div class="item"><small id="num"></small><h2 id="name"></h2><p id="advice"></p></div>
